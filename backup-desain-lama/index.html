@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Muhammad Ramdan</title>
+    <!-- Pastikan file output.css hasil build Tailwind CLI ada -->
+    <link rel="stylesheet" href="./output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- HEADER / NAVIGASI -->
+    <header class="fixed w-full top-0 bg-white/90 backdrop-blur-sm border-b border-slate-200 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-slate-900">Muhammad Ramdan</h1>
+            <nav>
+                <ul class="hidden md:flex gap-6">
+                    <li><a href="#about" class="text-sm font-medium text-slate-600 hover:text-violet-600">About</a></li>
+                    <li><a href="#education" class="text-sm font-medium text-slate-600 hover:text-violet-600">Education</a></li>
+                    <li><a href="#projects" class="text-sm font-medium text-slate-600 hover:text-violet-600">Projects</a></li>
+                    <li><a href="#contact" class="text-sm font-medium text-slate-600 hover:text-violet-600">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 pt-28 pb-10">
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="flex flex-col-reverse md:flex-row items-center gap-10 mb-20">
+            <div class="flex-1 text-center md:text-left">
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Halo, Saya <span class="text-violet-600">Muhammad Ramdan</span></h2>
+                <p class="text-lg text-slate-600 mb-6">Web Developer | Mahasiswa Teknik Informatika</p>
+                <div class="flex gap-4 justify-center md:justify-start">
+                    <a href="#projects" class="px-5 py-2.5 bg-violet-600 text-white rounded-lg font-medium hover:bg-violet-700 transition">Lihat Projects</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-white text-slate-700 border border-slate-300 rounded-lg font-medium hover:bg-slate-50 transition">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <div class="relative w-56 h-56 md:w-72 md:h-72">
+                    <div class="absolute inset-0 bg-violet-200 rounded-full blur-3xl opacity-40"></div>
+                    <img src="./images/profile.jpg" alt="Foto Profil" class="relative w-full h-full object-cover rounded-full border-4 border-white shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="mb-20">
+            <h2 class="text-2xl font-bold text-slate-900 mb-6 border-l-4 border-violet-600 pl-4">Tentang Saya</h2>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                <p class="text-slate-600 leading-relaxed">
+                    Saya adalah mahasiswa Teknik Informatika di Universitas Islam Riau yang passionate dalam Pengembangan Web. Saya senang belajar hal-hal baru dan membangun antarmuka yang menarik serta responsif. Fokus saya saat ini adalah mempelajari JavaScript, React, dan Tailwind CSS untuk membangun aplikasi web modern.
+                </p>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="mb-20">
+            <h2 class="text-2xl font-bold text-slate-900 mb-6 border-l-4 border-violet-600 pl-4">Riwayat Pendidikan</h2>
+            <div class="overflow-x-auto bg-white rounded-xl shadow-sm border border-slate-200">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-slate-50 border-b border-slate-200">
+                            <th class="p-4 font-semibold text-slate-700">Tahun</th>
+                            <th class="p-4 font-semibold text-slate-700">Institusi</th>
+                            <th class="p-4 font-semibold text-slate-700">Program Studi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-600">2024 - Sekarang</td>
+                            <td class="p-4 font-medium text-slate-900">Universitas Islam Riau</td>
+                            <td class="p-4 text-slate-600">Teknik Informatika</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-600">2021 - 2024</td>
+                            <td class="p-4 font-medium text-slate-900">SMK Negeri 1 Seberida</td>
+                            <td class="p-4 text-slate-600">Otomatisasi dan Tata Kelola Perkantoran</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="mb-20">
+            <h2 class="text-2xl font-bold text-slate-900 mb-6 border-l-4 border-violet-600 pl-4">Projects</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">                
+                <!-- PROJECT 1: BiNur Bakery -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-lg transition">
+                    <!-- Gambar Sampul (Ganti dengan gambar asli jika sudah ada) -->
+                    <img src="./images/project1.png" alt="Sampul Project BiNur Bakery" class="w-full h-80 object-cover">
+                    
+                    <div class="p-5">
+                        <div class="flex gap-2 mb-3">
+                            <span class="px-2 py-1 bg-orange-100 text-orange-700 text-xs font-medium rounded">Web</span>
+                            <span class="px-2 py-1 bg-amber-100 text-amber-700 text-xs font-medium rounded">HTML/CSS</span>
+                            <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-medium rounded">Responsif</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">BiNur Bakery</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Website landing page untuk Toko Roti dan Kue Tradisional Khas Indonesia dengan jaminan kualitas produk & layanan.
+                        </p>
+                        <a href="#" class="text-violet-600 text-sm font-medium hover:underline">Lihat Project &rarr;</a>
+                    </div>
+                </article>
+
+                <!-- PROJECT 2: Monely - Aplikasi Manajemen Keuangan Pribadi -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-lg transition">
+                    <!-- Gambar Sampul -->
+                    <img src="./images/project2.png" alt="Sampul Project Monely" class="w-full h-80 object-cover">
+                    
+                    <div class="p-5">
+                        <div class="flex gap-2 mb-3">
+                            <span class="px-2 py-1 bg-emerald-100 text-emerald-700 text-xs font-medium rounded">Mobile</span>
+                            <span class="px-2 py-1 bg-slate-100 text-slate-700 text-xs font-medium rounded">Prototype</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Monely</h3>
+                        <p class="text-slate-600 text-sm mb-4">
+                            Aplikasi manajemen keuangan pribadi berbasis mobile menggunakan metode Incremental untuk pencatatan transaksi harian.
+                        </p>
+                        <a href="#" class="text-violet-600 text-sm font-medium hover:underline">Lihat Project &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="mb-20">
+            <h2 class="text-2xl font-bold text-slate-900 mb-6 border-l-4 border-violet-600 pl-4">Hubungi Saya</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                
+                <!-- Info Kontak dengan Ikon -->
+                <div class="space-y-4">
+                    <p class="text-slate-600">Hubungi saya melalui:</p>
+                    
+                    <div class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-violet-600">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <span class="text-slate-700">muhammadramdan113096@gmail.com</span>
+                    </div>
+                    
+                    <div class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-violet-600">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span class="text-slate-700">Pekanbaru, Riau</span>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <form action="" method="post" class="space-y-4">
+                    <div>
+                        <label for="name" class="block mb-1.5 text-sm font-medium text-slate-700">Nama Lengkap:</label>
+                        <input type="text" id="name" name="name" required 
+                            class="w-full p-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block mb-1.5 text-sm font-medium text-slate-700">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@gmail.com" required 
+                            class="w-full p-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition">
+                    </div>
+
+                    <div>
+                        <label for="message" class="block mb-1.5 text-sm font-medium text-slate-700">Pesan:</label>
+                        <textarea id="message" name="message" rows="4" required 
+                            class="w-full p-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-2.5 bg-violet-600 text-white font-medium rounded-lg hover:bg-violet-700 transition">
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-slate-200 py-6 text-center">
+        <div class="max-w-5xl mx-auto px-4">
+            <p class="text-slate-600 text-sm">&copy; 2024 Muhammad Ramdan. All rights reserved.</p>
+            <div class="flex justify-center gap-4 mt-2">
+                <a href="#" class="text-slate-400 hover:text-violet-600 text-sm">GitHub</a>
+                <a href="#" class="text-slate-400 hover:text-violet-600 text-sm">LinkedIn</a>
+                <a href="#" class="text-slate-400 hover:text-violet-600 text-sm">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/feather-icons"></script>
+</body>
+</html>
