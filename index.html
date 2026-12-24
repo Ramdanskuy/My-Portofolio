@@ -317,55 +317,63 @@
         <!-- CONTACT SECTION -->
         <section id="contact" class="contact">
             <div class="rays" aria-hidden="true"></div>
-            <div class="wrap contact-grid">
-                <div>
-                    <h2 class="title title-big" data-title data-en="Contact Me">Hubungi Saya</h2>
-                    <p class="contact-cta" data-en="Let's connect and collaborate.">Mari berdiskusi dan berkolaborasi.</p>
-                    <p class="contact-lead" data-en="You can reach me at:">Saya dapat dihubungi melalui:</p>
-                    <ul class="contact-list">
-                        <li>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
-                            <a href="mailto:muhammadramdan113096@gmail.com">muhammadramdan113096<wbr>@gmail.com</a>
-                        </li>
-                        <li>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            <span>Pekanbaru, Riau</span>
-                        </li>
-                        <li>
-                            <svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                            <a href="https://github.com/Ramdanskuy" target="_blank" rel="noopener">github.com/Ramdanskuy</a>
-                        </li>
-                    </ul>
-                </div>
+            <div class="wrap">
+                <h2 class="title title-big" data-title data-en="Contact Me">Hubungi Saya</h2>
+                <p class="contact-cta" data-en="Let's connect and collaborate.">Mari berdiskusi dan berkolaborasi.</p>
 
-                <!-- Form ini membuka aplikasi email pengunjung dengan pesan yang sudah terisi (lihat js/main.js) -->
-                <form class="letter" action="mailto:muhammadramdan113096@gmail.com" method="post" enctype="text/plain">
-                    <label for="name" data-en="Full name">Nama lengkap</label>
-                    <input type="text" id="name" name="name" autocomplete="name" required>
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" autocomplete="email" placeholder="nama@email.com" required>
-                    <label for="message" data-en="Message">Pesan</label>
-                    <textarea id="message" name="message" rows="4" required></textarea>
-                    <button type="submit" class="btn btn-red">
-                        <span data-en="Send Message">Kirim Pesan</span>
-                        <svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 22 2l-6 20-4-8z"/><path d="M22 2 12 14"/></svg>
-                    </button>
-                    <p class="form-note" role="status"></p>
-                </form>
+                <div class="ink-card contact-card">
+                    <div class="contact-info">
+                        <h3 data-en="You can reach me at">Saya dapat dihubungi melalui</h3>
+                        <ul class="contact-list">
+                            <li><span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><a href="mailto:muhammadramdan113096@gmail.com">muhammadramdan113096<wbr>@gmail.com</a></li>
+                            <li><span class="icon-box"><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><a href="https://github.com/Ramdanskuy" target="_blank" rel="noopener">github.com/Ramdanskuy</a></li>
+                            <li><span class="icon-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6.5-8 12-8 12s-8-5.500-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span>Pekanbaru, Riau</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Form ini membuka aplikasi email pengunjung dengan pesan yang sudah terisi (lihat js/main.js) -->
+                    <form class="letter" action="mailto:muhammadramdan113096@gmail.com" method="post" enctype="text/plain">
+                        <label for="name" data-en="Full name">Nama lengkap</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="nama@email.com" required>
+                        <label for="message" data-en="Message">Pesan</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                        <button type="submit" class="btn btn-red">
+                            <span data-en="Send Message">Kirim Pesan</span>
+                            <svg class="plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 22 2l-6 20-4-8z"/><path d="M22 2 12 14"/></svg>
+                        </button>
+                        <p class="form-note" role="status"></p>
+                    </form>
+                </div>
             </div>
         </section>
     </main>
 
     <!-- FOOTER -->
     <footer class="site-footer">
-        <p data-en="&copy; 2026 Muhammad Ramdan. All rights reserved.">&copy; 2026 Muhammad Ramdan. Hak cipta dilindungi.</p>
-        <nav aria-label="Media sosial">
-            <a href="https://github.com/Ramdanskuy" target="_blank" rel="noopener">GitHub</a>
-            <a href="mailto:muhammadramdan113096@gmail.com">Email</a>
-            <!-- Aktifkan setelah alamat profil tersedia (ganti href="#"):
-            <a href="#">LinkedIn</a>
-            <a href="#">Instagram</a> -->
-        </nav>
+        <div class="wrap">
+            <div class="footer-top">
+                <a href="#hero" class="footer-logo">Muhammad Ramdan<b>.</b></a>
+                <nav class="footer-nav" aria-label="Navigasi bawah">
+                    <a href="#about" data-en="About">Tentang</a>
+                    <a href="#projects" data-en="Projects">Proyek</a>
+                    <a href="#certificates" data-en="Certificates">Sertifikat</a>
+                    <a href="#contact" data-en="Contact">Kontak</a>
+                </nav>
+                <div class="footer-social">
+                    <a class="icon-box" href="https://github.com/Ramdanskuy" target="_blank" rel="noopener" aria-label="GitHub"><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+                    <a class="icon-box" href="mailto:muhammadramdan113096@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a>
+                    <!-- Aktifkan setelah alamat profil tersedia (ganti href="#"):
+                    <a class="icon-box" href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.500V19M5 5v.01M10 19V9.500M10 13.500c0-5 8-5.500 8 0V19"/></svg></a>
+                    <a class="icon-box" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.200 6.800v.01"/></svg></a> -->
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="&copy; 2026 Muhammad Ramdan. All rights reserved.">&copy; 2026 Muhammad Ramdan. Hak cipta dilindungi.</p>
+                <a href="#hero" data-en="Back to top">Kembali ke atas</a>
+            </div>
+        </div>
     </footer>
 
     <script src="./js/vendor/gsap.min.js"></script>
