@@ -325,14 +325,19 @@
   gsap.set('.cert', { autoAlpha: 0, rotationY: -80, y: 60 });
   gsap.set('.cert .seal', { scale: 3, opacity: 0, rotation: -60 });
 
-  /* ---------- Contact ---------- */
-  gsap.from('.contact-cta, .contact-lead, .contact-list li', {
-    x: -70, opacity: 0, duration: 0.5, stagger: 0.12, ease: 'back.out(1.6)',
+  /* ---------- Kontak dan footer ---------- */
+  gsap.from('.contact-cta', {
+    x: -70, opacity: 0, duration: 0.5, ease: 'back.out(1.6)',
     scrollTrigger: { trigger: '.contact-cta', start: 'top 88%' },
   });
-  gsap.timeline({ scrollTrigger: { trigger: '.letter', start: 'top 80%' } })
-    .from('.letter', { y: 180, rotation: 9, autoAlpha: 0, duration: 0.8, ease: 'back.out(1.3)' })
-    .from('.letter input, .letter textarea', { scaleX: 0, transformOrigin: 'left', duration: 0.5, stagger: 0.1, ease: 'power4.out', clearProps: 'transform' }, 0.35);
+  gsap.timeline({ scrollTrigger: { trigger: '.contact-card', start: 'top 82%' } })
+    .from('.contact-card', { y: 160, rotation: 4, autoAlpha: 0, duration: 0.8, ease: 'back.out(1.3)' })
+    .from('.contact-info h3, .contact-list li', { x: -50, opacity: 0, duration: 0.45, stagger: 0.09, ease: 'back.out(1.8)' }, 0.35)
+    .from('.letter input, .letter textarea', { scaleX: 0, transformOrigin: 'left', duration: 0.5, stagger: 0.1, ease: 'power4.out', clearProps: 'transform' }, 0.4);
+  gsap.timeline({ scrollTrigger: { trigger: '.site-footer', start: 'top 90%' } })
+    .from('.footer-logo, .footer-nav a', { y: 40, opacity: 0, duration: 0.45, stagger: 0.07, ease: 'back.out(2)', clearProps: 'transform' })
+    .from('.footer-social a', { scale: 0, rotation: 60, duration: 0.45, stagger: 0.09, ease: 'back.out(2.6)', clearProps: 'transform' }, 0.3)
+    .from('.footer-bottom > *', { y: 20, opacity: 0, duration: 0.4, stagger: 0.1, clearProps: 'transform' }, 0.45);
 
   document.fonts.ready.then(() => ScrollTrigger.refresh());
   addEventListener('load', () => ScrollTrigger.refresh());
