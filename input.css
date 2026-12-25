@@ -403,10 +403,13 @@
   }
   .p-milad { --c: #b01055; }
   .p-trainhub { --c: #0d3f80; }
+  .p-gamevault { --c: #5b2a86; }
+  .p-movie { --c: #0a5c66; }
   .p-binur { --c: #a64f0c; }
   .p-monely { --c: #0b6b34; }
   .shot { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #fff; border-bottom: 5px solid var(--color-ink); }
   .shot img { position: absolute; inset: -6% 0; width: 100%; height: 112%; max-width: none; object-fit: cover; }
+  .p-gamevault .shot img, .p-movie .shot img { object-position: 0 50%; }
   .p-monely .shot img { object-fit: contain; object-position: 100% 100%; }
   .project-text { padding: 28px 24px 34px; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
