@@ -542,7 +542,7 @@
     .project:nth-of-type(even) .project-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
     .project:nth-of-type(even) .shot { order: 2; border-width: 0 0 0 5px; }
     .shot { aspect-ratio: auto; border-width: 0 5px 0 0; border-style: solid; border-color: var(--color-ink); }
-    .p-binur .shot img { object-position: 40% 50%; }
+    .p-binur .shot img { object-position: 0 50%; }
     .project-text { padding: 36px; align-self: center; }
     .contact-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0; }
     .contact-info { padding-right: 4vw; }
